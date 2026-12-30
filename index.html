@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fff4f3" />
+  <meta name="description" content="یک دنیای کوچولو پر از خاطره، عشق و لبخند برای مامان." />
+  <title>Mom's Little Universe ♡</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="floating-decor" aria-hidden="true"><span>♡</span><span>✿</span><span>♡</span><span>✧</span><span>❀</span></div>
+  <header class="topbar">
+    <a class="brand" href="#home">little universe <span>♡</span></a>
+    <button class="music-toggle" id="musicToggle" aria-label="انتخاب یا پخش موسیقی" title="موسیقی پس‌زمینه">♫ <span>Music</span></button><input id="audioUpload" type="file" accept="audio/*" hidden /><audio id="backgroundAudio" loop></audio>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE WORLD, JUST FOR YOU</p>
+        <h1>تولدت مبارک<br><em>مامان قشنگم</em> <span class="heart">♡</span></h1>
+        <p class="intro">یه گوشه‌ی کوچولو از دنیا رو فقط برای تو ساختم؛<br class="desktop-only" /> پر از عکس‌ها، خاطره‌ها و حرف‌هایی که شاید همیشه نگفتم.</p>
+        <button class="primary-btn" id="startBtn">بیا با هم سفر کنیم <span>←</span></button>
+        <p class="tiny-note">made with all my love, just for you</p>
+      </div>
+      <div class="hero-art" aria-label="قاب عکس‌های خاطره‌انگیز">
+        <div class="sunburst"></div>
+        <div class="polaroid p-one hero-photo" data-hero-index="0"><div class="photo-placeholder peach"><span>عکس قشنگمون</span></div><small>my safe place ♡</small></div>
+        <div class="polaroid p-two hero-photo" data-hero-index="1"><div class="photo-placeholder lilac"><span>یه خاطره شیرین</span></div><small>forever us</small></div>
+        <div class="hero-extra-photos" id="heroExtraPhotos"></div>
+        <div class="hero-edit-tools"><label class="upload-btn" for="heroUpload">＋ تغییر / افزودن عکس‌های بالای صفحه</label><input id="heroUpload" type="file" accept="image/*" multiple hidden /></div>
+        <div class="sticker sticker-heart">♡</div><div class="sticker sticker-flower">✿</div>
+      </div>
+    </section>
+
+    <section class="section choices" id="choose">
+      <div class="section-heading"><p class="eyebrow">PICK A LITTLE MAGIC</p><h2>از کجا شروع کنیم؟</h2><p>امروز همه‌چیز به انتخاب توئه، مامان!</p></div>
+      <div class="choice-grid">
+        <button class="choice-card rose" data-go="memories"><span class="choice-icon">📸</span><strong>Our Memories</strong><small>آلبوم خاطراتمون</small><span class="card-arrow">↙</span></button>
+        <button class="choice-card butter" data-go="story"><span class="choice-icon">🌷</span><strong>Our Little Story</strong><small>قصه‌ی من و تو</small><span class="card-arrow">↙</span></button>
+        <button class="choice-card lilac-card" data-go="letter"><span class="choice-icon">💌</span><strong>A Letter for You</strong><small>یه نامه از ته دلم</small><span class="card-arrow">↙</span></button>
+        <button class="choice-card mint" data-go="surprise"><span class="choice-icon">🎂</span><strong>Birthday Surprise</strong><small>یه سورپرایز کوچولو</small><span class="card-arrow">↙</span></button>
+      </div>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-heading"><p class="eyebrow">A MILLION LITTLE MOMENTS</p><h2>Our Memories <span>♡</span></h2><p>بعضی لحظه‌ها می‌گذرن، ولی تا همیشه توی قلبمون می‌مونن.</p></div>
+      <div class="memory-toolbar"><span id="photoCount">۰ عکس اضافه شده · ۲۴ قاب</span><div class="memory-actions"><button class="upload-btn" id="editModeBtn" type="button">✎ مدیریت آلبوم</button><label class="upload-btn" for="photoUpload">＋ انتخاب عکس‌ها</label><button class="upload-btn export-btn" id="exportBtn" type="button">↓ ذخیره نسخه سایت</button><input id="photoUpload" type="file" accept="image/*" multiple hidden /></div></div>
+      <div class="memory-grid" id="memoryGrid"></div>
+      <p class="section-hint">در حالت مدیریت، متن زیر عکس‌ها رو ویرایش کن، عکس‌ها رو جابه‌جا کن یا حذف کن. تغییرات در همین مرورگر ذخیره می‌شن؛ برای انتشار روی سایت، «ذخیره نسخه سایت» رو بزن و فایل خروجی رو کنار index.html قرار بده و دوباره Deploy کن.</p>
+    </section>
+
+    <section class="section story-section" id="story">
+      <div class="story-card">
+        <div class="story-flower">✿</div><p class="eyebrow">OUR LITTLE STORY</p><h2>قصه‌ی قشنگ من و تو</h2>
+        <p class="story-text">از وقتی یادمه، یه نفر بوده که حضورش خونه رو شبیه خونه کرده؛ کسی که با یه نگاه می‌فهمه چی توی دلمه، باهام می‌خنده و حتی توی سخت‌ترین روزها، پناه منه.</p>
+        <p class="story-text">این صفحه هنوز جای خاطره‌های مخصوص خودمونه؛ از شیطنت‌های بچگی تا خنده‌هایی که هیچ‌وقت قدیمی نمی‌شن.</p>
+        <div class="signature">با عشق، دخترت <span>♡</span></div>
+      </div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="letter-envelope"><div class="envelope-top"></div><div class="letter-paper"><span class="letter-flower">✿</span><p class="eyebrow">A LETTER FROM MY HEART</p><h2>برای تو، مامان</h2><p>مامان عزیزتر از جونم،</p><p>شاید نتونم با هیچ هدیه‌ای اندازه‌ی عشقی که بهت دارم رو نشون بدم، اما دلم می‌خواست یه چیزی بسازم که هر وقت دلت خواست، بازش کنی و یادت بیاد چقدر دوستت دارم.</p><p>ممنونم برای تمام وقت‌هایی که کنارم بودی، برای صبوری‌هات، برای دلگرمی‌هات و برای تمام عشق بی‌قیدوشرطت.</p><p>آرزو می‌کنم سال جدید زندگیت پر از سلامتی، آرامش، خنده و اتفاق‌های قشنگ باشه. دوست دارم هزاران خاطره‌ی دیگه هم با هم بسازیم.</p><p class="letter-end">دوستت دارم، بیشتر از چیزی که کلمه‌ها بتونن بگن.</p><div class="signature">دخترت، همیشه <span>♡</span></div></div></div>
+    </section>
+
+    <section class="section surprise-section" id="surprise">
+      <div class="surprise-inner"><p class="eyebrow">ONE LAST LITTLE THING</p><div class="gift-box" id="giftBox" role="button" tabindex="0" aria-label="باز کردن کادو"><span>🎁</span></div><h2>یه آرزوی کوچولو دارم...</h2><p>روی کادو بزن تا آرزوم رو ببینی.</p><button class="primary-btn" id="wishBtn">باز کردن کادو ♡</button><div class="wish-message" id="wishMessage" hidden>آرزو می‌کنم همیشه سالم و خوشحال باشی؛ و من سال‌های سال فرصت داشته باشم بغلت کنم، باهات بخندم و برات دختر کوچولوت بمونم. <strong>تولدت مبارک، همه‌ی دنیای من! ♡</strong></div></div>
+    </section>
+  </main>
+
+  <footer><span>made with love</span> <b>♡</b> <span>for the best mom in the universe</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
